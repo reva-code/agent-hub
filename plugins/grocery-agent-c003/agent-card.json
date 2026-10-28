@@ -19,7 +19,7 @@
     "organization": "Agent Factory",
     "url": "http://localhost:8000"
   },
-  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/c003b63fc5",
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/grocery-agent-c003",
   "skills": [
     {
       "id": "read_file",

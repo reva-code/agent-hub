@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "00ea81ced7",
+      "name": "poet-00ea",
       "version": "2.0.0",
       "description": "Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes.",
       "author": {
@@ -21,11 +21,11 @@
         "heartfelt",
         "lyrical"
       ],
-      "source": "./plugins/00ea81ced7",
+      "source": "./plugins/poet-00ea",
       "category": "Agent Factory"
     },
     {
-      "name": "01ebbdeb5c",
+      "name": "menu-agent-01eb",
       "version": "1.0.0",
       "description": "Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences.",
       "author": {
@@ -40,11 +40,11 @@
         "indian-cuisine",
         "budget"
       ],
-      "source": "./plugins/01ebbdeb5c",
+      "source": "./plugins/menu-agent-01eb",
       "category": "Agent Factory"
     },
     {
-      "name": "c003b63fc5",
+      "name": "grocery-agent-c003",
       "version": "1.0.0",
       "description": "Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget.",
       "author": {
@@ -58,7 +58,7 @@
         "budget",
         "inr"
       ],
-      "source": "./plugins/c003b63fc5",
+      "source": "./plugins/grocery-agent-c003",
       "category": "Agent Factory"
     },
     {
@@ -78,7 +78,7 @@
       "category": "Agent Factory"
     },
     {
-      "name": "dd8e17d765",
+      "name": "marketing-localizer-dd8e",
       "version": "1.0.0",
       "description": "Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale.",
       "author": {
@@ -94,7 +94,7 @@
         "product-copy",
         "multilingual"
       ],
-      "source": "./plugins/dd8e17d765",
+      "source": "./plugins/marketing-localizer-dd8e",
       "category": "Agent Factory"
     },
     {

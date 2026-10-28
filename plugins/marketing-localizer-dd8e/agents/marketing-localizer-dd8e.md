@@ -1,5 +1,5 @@
 ---
-name: dd8e17d765
+name: marketing-localizer-dd8e
 description: "Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale."
 tools: WebSearch, WebFetch, Write, Edit
 model: inherit

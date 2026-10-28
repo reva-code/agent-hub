@@ -1,5 +1,5 @@
 ---
-name: 00ea81ced7
+name: poet-00ea
 description: "Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes."
 tools: Write, Edit
 model: inherit

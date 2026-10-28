@@ -1,5 +1,5 @@
 ---
-name: 01ebbdeb5c
+name: menu-agent-01eb
 description: "Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences."
 tools: Write, Edit
 model: inherit

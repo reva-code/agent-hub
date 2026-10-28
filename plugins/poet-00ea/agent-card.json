@@ -19,7 +19,7 @@
     "organization": "Agent Factory",
     "url": "http://localhost:8000"
   },
-  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/00ea81ced7",
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/poet-00ea",
   "skills": [
     {
       "id": "write_file",

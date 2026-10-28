@@ -14,10 +14,10 @@ Each folder also has an `agent-card.json` (A2A) whose `url` calls the live agent
 | Agent | Install name | What it does | Skills |
 |---|---|---|---|
 | [Data Analyst](plugins/data-analyst) | `data-analyst` | Analyses datasets (CSV), computes statistics and explains insights. | Data Analysis, Run Python, Read File, Write File |
-| [Grocery Agent](plugins/c003b63fc5) | `c003b63fc5` | Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget. | Read File, Run Python, Write File |
-| [Marketing Localizer](plugins/dd8e17d765) | `dd8e17d765` | Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale. | Critique & Review, Web Search, Write File |
-| [Menu Agent](plugins/01ebbdeb5c) | `01ebbdeb5c` | Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences. | Write File |
-| [Poet](plugins/00ea81ced7) | `00ea81ced7` | Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes. | Write File, Critique & Review |
+| [Grocery Agent](plugins/grocery-agent-c003) | `grocery-agent-c003` | Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget. | Read File, Run Python, Write File |
+| [Marketing Localizer](plugins/marketing-localizer-dd8e) | `marketing-localizer-dd8e` | Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale. | Critique & Review, Web Search, Write File |
+| [Menu Agent](plugins/menu-agent-01eb) | `menu-agent-01eb` | Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences. | Write File |
+| [Poet](plugins/poet-00ea) | `poet-00ea` | Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes. | Write File, Critique & Review |
 | [Quality Reviewer](plugins/reviewer) | `reviewer` | Reviews documents and code for accuracy, completeness and clarity, and gives actionable feedback. | Critique & Review, Read File |
 | [Repo Engineer](plugins/repo-engineer) | `repo-engineer` | Makes code changes in the team's git repository inside an isolated AX sandbox and delivers a reviewed branch. | Write Code, Run Python, Read File, Write File |
 | [Research Analyst](plugins/researcher) | `researcher` | Researches topics on the web, gathers and cross-checks facts, and produces sourced findings. | Web Search, Summarize, Write File |

@@ -1,5 +1,5 @@
 ---
-name: c003b63fc5
+name: grocery-agent-c003
 description: "Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget."
 tools: Read, Glob, Grep, Bash, Write, Edit
 model: inherit
