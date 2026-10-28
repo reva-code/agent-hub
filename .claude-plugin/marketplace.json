@@ -1,0 +1,24 @@
+{
+  "name": "agent-hub",
+  "owner": {
+    "name": "Agent Factory"
+  },
+  "plugins": [
+    {
+      "name": "researcher",
+      "version": "1.0.0",
+      "description": "Researches topics on the web, gathers and cross-checks facts, and produces sourced findings.",
+      "author": {
+        "name": "Agent Factory"
+      },
+      "keywords": [
+        "research",
+        "web",
+        "facts",
+        "sources"
+      ],
+      "source": "./plugins/researcher",
+      "category": "Agent Factory"
+    }
+  ]
+}
