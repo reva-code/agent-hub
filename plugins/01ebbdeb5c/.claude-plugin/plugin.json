@@ -1,0 +1,17 @@
+{
+  "name": "01ebbdeb5c",
+  "version": "1.0.0",
+  "description": "Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences.",
+  "author": {
+    "name": "Agent Factory"
+  },
+  "keywords": [
+    "menu",
+    "meal-planning",
+    "dinner",
+    "recipes",
+    "cooking",
+    "indian-cuisine",
+    "budget"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "writer",
+  "version": "1.0.0",
+  "description": "Turns notes and findings into clear, well-structured reports and documentation.",
+  "author": {
+    "name": "Agent Factory"
+  },
+  "keywords": [
+    "writing",
+    "report",
+    "documentation"
+  ]
+}

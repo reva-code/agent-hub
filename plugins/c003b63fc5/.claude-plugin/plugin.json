@@ -1,0 +1,16 @@
+{
+  "name": "c003b63fc5",
+  "version": "1.0.0",
+  "description": "Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget.",
+  "author": {
+    "name": "Agent Factory"
+  },
+  "keywords": [
+    "grocery",
+    "shopping-list",
+    "quantities",
+    "cost-estimation",
+    "budget",
+    "inr"
+  ]
+}

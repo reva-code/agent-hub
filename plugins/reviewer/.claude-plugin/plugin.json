@@ -1,0 +1,14 @@
+{
+  "name": "reviewer",
+  "version": "1.0.0",
+  "description": "Reviews documents and code for accuracy, completeness and clarity, and gives actionable feedback.",
+  "author": {
+    "name": "Agent Factory"
+  },
+  "keywords": [
+    "review",
+    "quality",
+    "critique",
+    "editing"
+  ]
+}
