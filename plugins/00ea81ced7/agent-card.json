@@ -1,0 +1,48 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Poet",
+  "description": "Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes.",
+  "url": "http://127.0.0.1:4000/a2a/e1870bb4-9e1a-486d-b772-d9637a8702ec",
+  "preferredTransport": "JSONRPC",
+  "version": "2",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "provider": {
+    "organization": "Agent Factory",
+    "url": "http://localhost:8000"
+  },
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/00ea81ced7",
+  "skills": [
+    {
+      "id": "write_file",
+      "name": "Write File",
+      "description": "Save deliverables (reports, code, data) to the task workspace.",
+      "tags": [
+        "files",
+        "io",
+        "output",
+        "deliverable"
+      ]
+    },
+    {
+      "id": "critique",
+      "name": "Critique & Review",
+      "description": "Review work for correctness, clarity and completeness, and suggest concrete fixes.",
+      "tags": [
+        "review",
+        "critique",
+        "quality",
+        "feedback",
+        "editing"
+      ]
+    }
+  ]
+}

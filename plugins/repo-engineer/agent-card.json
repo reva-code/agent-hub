@@ -1,0 +1,70 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Repo Engineer",
+  "description": "Makes code changes in the team's git repository inside an isolated AX sandbox and delivers a reviewed branch.",
+  "url": "http://127.0.0.1:4000/a2a/8723d7e6-fa59-4672-8baf-bbb84a04360a",
+  "preferredTransport": "JSONRPC",
+  "version": "1",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "provider": {
+    "organization": "Agent Factory",
+    "url": "http://localhost:8000"
+  },
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/repo-engineer",
+  "skills": [
+    {
+      "id": "write_code",
+      "name": "Write Code",
+      "description": "Write, refactor and explain production-quality code.",
+      "tags": [
+        "coding",
+        "software",
+        "programming",
+        "development"
+      ]
+    },
+    {
+      "id": "run_python",
+      "name": "Run Python",
+      "description": "Execute Python code in a sandboxed subprocess and return stdout/stderr.",
+      "tags": [
+        "coding",
+        "python",
+        "execution",
+        "compute",
+        "data"
+      ]
+    },
+    {
+      "id": "read_file",
+      "name": "Read File",
+      "description": "Read files from the task workspace or the shared input folder.",
+      "tags": [
+        "files",
+        "io",
+        "documents",
+        "input"
+      ]
+    },
+    {
+      "id": "write_file",
+      "name": "Write File",
+      "description": "Save deliverables (reports, code, data) to the task workspace.",
+      "tags": [
+        "files",
+        "io",
+        "output",
+        "deliverable"
+      ]
+    }
+  ]
+}

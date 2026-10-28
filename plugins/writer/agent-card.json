@@ -1,0 +1,58 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Technical Writer",
+  "description": "Turns notes and findings into clear, well-structured reports and documentation.",
+  "url": "http://127.0.0.1:4000/a2a/62f454ef-f066-4cac-9721-9b3e6aa65093",
+  "preferredTransport": "JSONRPC",
+  "version": "1",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "provider": {
+    "organization": "Agent Factory",
+    "url": "http://localhost:8000"
+  },
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/writer",
+  "skills": [
+    {
+      "id": "summarize",
+      "name": "Summarize",
+      "description": "Condense long text into clear, faithful summaries at the requested length.",
+      "tags": [
+        "writing",
+        "summarization",
+        "condense",
+        "tl;dr"
+      ]
+    },
+    {
+      "id": "read_file",
+      "name": "Read File",
+      "description": "Read files from the task workspace or the shared input folder.",
+      "tags": [
+        "files",
+        "io",
+        "documents",
+        "input"
+      ]
+    },
+    {
+      "id": "write_file",
+      "name": "Write File",
+      "description": "Save deliverables (reports, code, data) to the task workspace.",
+      "tags": [
+        "files",
+        "io",
+        "output",
+        "deliverable"
+      ]
+    }
+  ]
+}

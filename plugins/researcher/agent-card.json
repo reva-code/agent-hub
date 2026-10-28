@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Research Analyst",
   "description": "Researches topics on the web, gathers and cross-checks facts, and produces sourced findings.",
-  "url": "http://localhost:8000/a2a/agt_researcher",
+  "url": "http://127.0.0.1:4000/a2a/e03c6741-b316-4953-af27-eace6a1a630f",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {

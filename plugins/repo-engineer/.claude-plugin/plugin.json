@@ -1,0 +1,17 @@
+{
+  "name": "repo-engineer",
+  "version": "1.0.0",
+  "description": "Makes code changes in the team's git repository inside an isolated AX sandbox and delivers a reviewed branch.",
+  "author": {
+    "name": "Agent Factory"
+  },
+  "keywords": [
+    "repository",
+    "git",
+    "code change",
+    "branch",
+    "pull request",
+    "tests",
+    "python"
+  ]
+}
