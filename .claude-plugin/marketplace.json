@@ -3,6 +3,9 @@
   "owner": {
     "name": "Agent Factory"
   },
+  "metadata": {
+    "description": "Agents from the Agent Factory, as Claude Code plugins."
+  },
   "plugins": [
     {
       "name": "poet-00ea",
