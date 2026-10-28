@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Marketing Localizer",
   "description": "Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale.",
-  "url": "http://127.0.0.1:4000/a2a/b587d2bf-a875-4664-a71d-ecedbf5680ec",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/marketing-localizer-dd8e",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {

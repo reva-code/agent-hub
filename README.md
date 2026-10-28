@@ -9,7 +9,7 @@ the Agent Factory.
 ```
 
 Then ask Claude Code to use the agent (for example "use the researcher agent to ...").
-Each folder also has an `agent-card.json` (A2A) whose `url` calls the live agent through the AI hub.
+Each folder also has the agent's A2A `agent-card.json`, as listed in the AI hub.
 
 | Agent | Install name | What it does | Skills |
 |---|---|---|---|

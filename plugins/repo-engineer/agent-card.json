@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Repo Engineer",
   "description": "Makes code changes in the team's git repository inside an isolated AX sandbox and delivers a reviewed branch.",
-  "url": "http://127.0.0.1:4000/a2a/8723d7e6-fa59-4672-8baf-bbb84a04360a",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/repo-engineer",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {

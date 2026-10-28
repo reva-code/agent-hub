@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Software Engineer",
   "description": "Writes, runs and debugs code; builds small tools and scripts.",
-  "url": "http://127.0.0.1:4000/a2a/1f242660-1f2a-4cb1-b1a7-d0603d61bc36",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/engineer",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {

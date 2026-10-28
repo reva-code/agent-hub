@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Poet",
   "description": "Writes original, emotionally resonant poems and occasional verse on commission for people, relationships, milestones and tributes.",
-  "url": "http://127.0.0.1:4000/a2a/e1870bb4-9e1a-486d-b772-d9637a8702ec",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/poet-00ea",
   "preferredTransport": "JSONRPC",
   "version": "2",
   "capabilities": {

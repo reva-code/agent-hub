@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Grocery Agent",
   "description": "Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget.",
-  "url": "http://127.0.0.1:4000/a2a/0a74c88d-da7e-4548-bee3-9c676355c8e5",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/grocery-agent-c003",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {

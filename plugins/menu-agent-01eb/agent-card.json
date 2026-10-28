@@ -2,7 +2,7 @@
   "protocolVersion": "0.3.0",
   "name": "Menu Agent",
   "description": "Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences.",
-  "url": "http://127.0.0.1:4000/a2a/65b90fd1-aa5d-4206-a6e1-ea76aec140de",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/menu-agent-01eb",
   "preferredTransport": "JSONRPC",
   "version": "1",
   "capabilities": {
