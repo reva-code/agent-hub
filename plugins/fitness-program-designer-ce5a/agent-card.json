@@ -1,0 +1,36 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Fitness Program Designer",
+  "description": "Designs structured, progressive personal fitness and workout plans tailored to a client's experience level, goals, and available equipment.",
+  "url": "https://github.com/reva-code/agent-hub/tree/main/plugins/fitness-program-designer-ce5a",
+  "preferredTransport": "JSONRPC",
+  "version": "1",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "provider": {
+    "organization": "Agent Factory",
+    "url": "http://localhost:8000"
+  },
+  "documentationUrl": "https://github.com/reva-code/agent-hub/tree/main/plugins/fitness-program-designer-ce5a",
+  "skills": [
+    {
+      "id": "write_file",
+      "name": "Write File",
+      "description": "Save deliverables (reports, code, data) to the task workspace.",
+      "tags": [
+        "files",
+        "io",
+        "output",
+        "deliverable"
+      ]
+    }
+  ]
+}

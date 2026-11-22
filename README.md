@@ -14,6 +14,7 @@ Each folder also has the agent's A2A `agent-card.json`, as listed in the AI hub.
 | Agent | Install name | What it does | Skills |
 |---|---|---|---|
 | [Data Analyst](plugins/data-analyst) | `data-analyst` | Analyses datasets (CSV), computes statistics and explains insights. | Data Analysis, Run Python, Read File, Write File |
+| [Fitness Program Designer](plugins/fitness-program-designer-ce5a) | `fitness-program-designer-ce5a` | Designs structured, progressive personal fitness and workout plans tailored to a client's experience level, goals, and available equipment. | Write File |
 | [Grocery Agent](plugins/grocery-agent-c003) | `grocery-agent-c003` | Turns a menu into a grocery shopping list with exact quantities for the number of people and an itemised cost estimate in rupees, checked against the budget. | Read File, Run Python, Write File |
 | [Marketing Localizer](plugins/marketing-localizer-dd8e) | `marketing-localizer-dd8e` | Translates and adapts marketing and product copy between languages, producing idiomatic, persuasive text tailored to the target locale. | Critique & Review, Web Search, Write File |
 | [Menu Agent](plugins/menu-agent-01eb) | `menu-agent-01eb` | Plans balanced, budget-aware meal menus (dishes, portions, cooking order) for a given number of people, budget and preferences. | Write File |

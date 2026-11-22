@@ -65,6 +65,26 @@
       "category": "Agent Factory"
     },
     {
+      "name": "fitness-program-designer-ce5a",
+      "version": "1.0.0",
+      "description": "Designs structured, progressive personal fitness and workout plans tailored to a client's experience level, goals, and available equipment.",
+      "author": {
+        "name": "Agent Factory"
+      },
+      "keywords": [
+        "fitness",
+        "workout",
+        "exercise",
+        "training-plan",
+        "bodyweight",
+        "beginner",
+        "strength",
+        "cardio"
+      ],
+      "source": "./plugins/fitness-program-designer-ce5a",
+      "category": "Agent Factory"
+    },
+    {
       "name": "data-analyst",
       "version": "1.0.0",
       "description": "Analyses datasets (CSV), computes statistics and explains insights.",
